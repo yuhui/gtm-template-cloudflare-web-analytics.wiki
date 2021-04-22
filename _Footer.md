@@ -1,1 +1,4 @@
+Copyright &copy; 2021 [Yuhui](https://yuhui.sg?utm_source=yuhui.github.com&utm_medium=app&utm_campaign=GTM+tag+templates&utm_content=Cloudflare+Web+Analytics). All rights reserved.
+
+Licensed under the Apache License version 2.0.
 [Terms of Service](https://yuhui.sg/terms-of-service.html?utm_source=yuhui.github.com&utm_medium=app&utm_campaign=GTM+tag+templates&utm_content=Cloudflare+Web+Analytics) | [Privacy Policy](https://yuhui.sg/privacy-policy.html?utm_source=yuhui.github.com&utm_medium=app&utm_campaign=GTM+tag+templates&utm_content=Cloudflare+Web+Analytics) | [Cookie Policy](https://yuhui.sg/cookie-policy.html?utm_source=yuhui.github.com&utm_medium=app&utm_campaign=GTM+tag+templates&utm_content=Cloudflare+Web+Analytics) | [Acceptable Use Policy](https://yuhui.sg/acceptable-use-policy.html?utm_source=yuhui.github.com&utm_medium=app&utm_campaign=GTM+tag+templates&utm_content=Cloudflare+Web+Analytics)
