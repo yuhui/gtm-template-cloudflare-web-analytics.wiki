@@ -8,6 +8,6 @@ This template implements the [Cloudflare Web Analytics](https://www.cloudflare.c
 
 ## Copyright
 
-Copyright &copy; Yuhui 2021. All rights reserved.
+Copyright &copy; [Yuhui](https://yuhui.sg?utm_source=yuhui.github.com&utm_medium=app&utm_campaign=GTM+tag+templates&utm_content=Cloudflare+Web+Analytics) 2021. All rights reserved.
 
 Licensed under the Apache License version 2.0.
