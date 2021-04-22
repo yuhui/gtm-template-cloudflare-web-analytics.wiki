@@ -4,6 +4,8 @@ The **Cloudflare Web Analytics** custom tag template is an **unofficial** tag te
 
 This template implements the [Cloudflare Web Analytics](https://www.cloudflare.com/web-analytics/) snippet on your website.
 
+[Refer to the instructions for more information on how to build a tag from this tag template.](https://github.com/yuhui/gtm-template-cloudflare-web-analytics/wiki/Instructions)
+
 ## Copyright
 
 Copyright &copy; Yuhui 2021. All rights reserved.
